@@ -3,8 +3,8 @@ package jwt
 
 import (
 	"errors"
-	"github.com/Adam0120/sdk-uilis/config"
-	"github.com/Adam0120/sdk-uilis/logger"
+	"github.com/Adam0120/sdk-utils/config"
+	"github.com/Adam0120/sdk-utils/logger"
 	"strings"
 	"time"
 

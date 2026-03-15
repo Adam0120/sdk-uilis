@@ -1,8 +1,8 @@
 package middlewares
 
 import (
-	"github.com/Adam0120/sdk-uilis/logger"
-	"github.com/Adam0120/sdk-uilis/response"
+	"github.com/Adam0120/sdk-utils/logger"
+	"github.com/Adam0120/sdk-utils/response"
 	"net"
 	"net/http/httputil"
 	"os"

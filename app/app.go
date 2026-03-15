@@ -2,8 +2,8 @@
 package app
 
 import (
-	"github.com/Adam0120/sdk-uilis/config"
-	"github.com/Adam0120/sdk-uilis/helpers"
+	"github.com/Adam0120/sdk-utils/config"
+	"github.com/Adam0120/sdk-utils/helpers"
 	"github.com/gin-gonic/gin"
 	"strconv"
 	"time"

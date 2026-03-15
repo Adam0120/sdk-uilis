@@ -2,10 +2,10 @@ package order
 
 import (
 	"errors"
-	"github.com/Adam0120/sdk-uilis/app"
-	"github.com/Adam0120/sdk-uilis/database"
-	"github.com/Adam0120/sdk-uilis/helpers"
-	"github.com/Adam0120/sdk-uilis/wtredis"
+	"github.com/Adam0120/sdk-utils/app"
+	"github.com/Adam0120/sdk-utils/database"
+	"github.com/Adam0120/sdk-utils/helpers"
+	"github.com/Adam0120/sdk-utils/wtredis"
 	"go.uber.org/zap/buffer"
 )
 

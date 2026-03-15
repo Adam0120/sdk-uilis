@@ -1,8 +1,8 @@
 package role_info
 
 import (
-	"github.com/Adam0120/sdk-uilis/database"
-	"github.com/Adam0120/sdk-uilis/models"
+	"github.com/Adam0120/sdk-utils/database"
+	"github.com/Adam0120/sdk-utils/models"
 	"github.com/spf13/cast"
 	"gorm.io/gorm"
 	"time"

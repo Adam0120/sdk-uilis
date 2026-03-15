@@ -1,7 +1,7 @@
 package kafka
 
 import (
-	"github.com/Adam0120/sdk-uilis/config"
+	"github.com/Adam0120/sdk-utils/config"
 	"github.com/segmentio/kafka-go"
 	"time"
 )

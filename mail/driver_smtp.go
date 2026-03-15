@@ -3,7 +3,7 @@ package mail
 import (
 	"crypto/tls"
 	"fmt"
-	"github.com/Adam0120/sdk-uilis/logger"
+	"github.com/Adam0120/sdk-utils/logger"
 	"net/smtp"
 
 	emailPKG "github.com/jordan-wright/email"

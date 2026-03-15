@@ -4,7 +4,7 @@ package logger
 import (
 	"encoding/json"
 	"fmt"
-	"github.com/Adam0120/sdk-uilis/config"
+	"github.com/Adam0120/sdk-utils/config"
 	rotatelogs "github.com/lestrrat-go/file-rotatelogs"
 	"os"
 	"strings"

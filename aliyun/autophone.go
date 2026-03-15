@@ -2,8 +2,8 @@ package aliyun
 
 import (
 	"errors"
-	"github.com/Adam0120/sdk-uilis/config"
-	"github.com/Adam0120/sdk-uilis/logger"
+	"github.com/Adam0120/sdk-utils/config"
+	"github.com/Adam0120/sdk-utils/logger"
 	openapi "github.com/alibabacloud-go/darabonba-openapi/v2/client"
 	dypnsapi20170525 "github.com/alibabacloud-go/dypnsapi-20170525/v2/client"
 	util "github.com/alibabacloud-go/tea-utils/v2/service"

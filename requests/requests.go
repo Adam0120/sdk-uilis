@@ -2,7 +2,7 @@
 package requests
 
 import (
-	"github.com/Adam0120/sdk-uilis/response"
+	"github.com/Adam0120/sdk-utils/response"
 	"github.com/gin-gonic/gin"
 	"github.com/thedevsaddam/govalidator"
 )

@@ -3,8 +3,8 @@ package middlewares
 
 import (
 	"bytes"
-	"github.com/Adam0120/sdk-uilis/helpers"
-	"github.com/Adam0120/sdk-uilis/logger"
+	"github.com/Adam0120/sdk-utils/helpers"
+	"github.com/Adam0120/sdk-utils/logger"
 	"io"
 	"sync"
 	"time"

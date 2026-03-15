@@ -2,7 +2,7 @@
 package response
 
 import (
-	"github.com/Adam0120/sdk-uilis/logger"
+	"github.com/Adam0120/sdk-utils/logger"
 	"go.uber.org/zap"
 	"net/http"
 

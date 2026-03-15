@@ -1,11 +1,11 @@
 package middlewares
 
 import (
-	"github.com/Adam0120/sdk-uilis/app"
-	"github.com/Adam0120/sdk-uilis/config"
-	"github.com/Adam0120/sdk-uilis/limiter"
-	"github.com/Adam0120/sdk-uilis/logger"
-	"github.com/Adam0120/sdk-uilis/response"
+	"github.com/Adam0120/sdk-utils/app"
+	"github.com/Adam0120/sdk-utils/config"
+	"github.com/Adam0120/sdk-utils/limiter"
+	"github.com/Adam0120/sdk-utils/logger"
+	"github.com/Adam0120/sdk-utils/response"
 	"github.com/gin-gonic/gin"
 )
 

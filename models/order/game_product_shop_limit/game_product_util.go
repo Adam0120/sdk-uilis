@@ -1,7 +1,7 @@
 package game_product_shop_limit
 
 import (
-	"github.com/Adam0120/sdk-uilis/database"
+	"github.com/Adam0120/sdk-utils/database"
 )
 
 func Create(data GameProductShopLimit) error {

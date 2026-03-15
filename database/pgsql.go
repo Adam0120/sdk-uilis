@@ -3,8 +3,8 @@ package database
 
 import (
 	"database/sql"
-	"github.com/Adam0120/sdk-uilis/config"
-	"github.com/Adam0120/sdk-uilis/logger"
+	"github.com/Adam0120/sdk-utils/config"
+	"github.com/Adam0120/sdk-utils/logger"
 	"gorm.io/driver/postgres"
 	"gorm.io/gorm"
 	gormlogger "gorm.io/gorm/logger"

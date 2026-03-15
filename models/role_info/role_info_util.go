@@ -2,8 +2,8 @@ package role_info
 
 import (
 	"errors"
-	"github.com/Adam0120/sdk-uilis/app"
-	"github.com/Adam0120/sdk-uilis/logger"
+	"github.com/Adam0120/sdk-utils/app"
+	"github.com/Adam0120/sdk-utils/logger"
 	"github.com/spf13/cast"
 	"go.uber.org/zap"
 	"gorm.io/gorm"

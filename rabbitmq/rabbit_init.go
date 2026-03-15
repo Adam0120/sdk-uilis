@@ -2,7 +2,7 @@ package rabbitmq
 
 import (
 	"context"
-	"github.com/Adam0120/sdk-uilis/config"
+	"github.com/Adam0120/sdk-utils/config"
 	amqp "github.com/rabbitmq/amqp091-go"
 	"log"
 )

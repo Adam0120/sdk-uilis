@@ -2,10 +2,10 @@
 package order
 
 import (
-	"github.com/Adam0120/sdk-uilis/app"
-	"github.com/Adam0120/sdk-uilis/database"
-	"github.com/Adam0120/sdk-uilis/logger"
-	"github.com/Adam0120/sdk-uilis/models"
+	"github.com/Adam0120/sdk-utils/app"
+	"github.com/Adam0120/sdk-utils/database"
+	"github.com/Adam0120/sdk-utils/logger"
+	"github.com/Adam0120/sdk-utils/models"
 	"go.uber.org/zap"
 	"time"
 )

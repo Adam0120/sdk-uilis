@@ -3,7 +3,7 @@ package mail
 
 import (
 	"fmt"
-	"github.com/Adam0120/sdk-uilis/config"
+	"github.com/Adam0120/sdk-utils/config"
 	"sync"
 )
 

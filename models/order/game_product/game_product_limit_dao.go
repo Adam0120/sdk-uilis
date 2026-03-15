@@ -1,7 +1,7 @@
 package game_product
 
 import (
-	"github.com/Adam0120/sdk-uilis/database"
+	"github.com/Adam0120/sdk-utils/database"
 	"gorm.io/gorm"
 )
 

@@ -1,4 +1,4 @@
-module github.com/Adam0120/sdk-uilis
+module github.com/Adam0120/sdk-utils
 
 go 1.26.0
 

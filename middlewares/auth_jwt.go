@@ -2,9 +2,9 @@
 package middlewares
 
 import (
-	"github.com/Adam0120/sdk-uilis/jwt"
-	"github.com/Adam0120/sdk-uilis/models/user"
-	"github.com/Adam0120/sdk-uilis/response"
+	"github.com/Adam0120/sdk-utils/jwt"
+	"github.com/Adam0120/sdk-utils/models/user"
+	"github.com/Adam0120/sdk-utils/response"
 	"github.com/gin-gonic/gin"
 )
 

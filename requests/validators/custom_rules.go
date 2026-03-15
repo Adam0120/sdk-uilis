@@ -4,8 +4,8 @@ package validators
 import (
 	"errors"
 	"fmt"
-	"github.com/Adam0120/sdk-uilis/database"
-	"github.com/Adam0120/sdk-uilis/helpers"
+	"github.com/Adam0120/sdk-utils/database"
+	"github.com/Adam0120/sdk-utils/helpers"
 	"strconv"
 	"strings"
 	"unicode/utf8"

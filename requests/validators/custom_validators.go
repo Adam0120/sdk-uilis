@@ -2,7 +2,7 @@
 package validators
 
 import (
-	"github.com/Adam0120/sdk-uilis/verifycode"
+	"github.com/Adam0120/sdk-utils/verifycode"
 )
 
 // ValidatePasswordConfirm 自定义规则，检查两次密码是否正确

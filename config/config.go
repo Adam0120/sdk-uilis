@@ -5,7 +5,7 @@ import (
 	"bytes"
 	"flag"
 	"fmt"
-	"github.com/Adam0120/sdk-uilis/helpers"
+	"github.com/Adam0120/sdk-utils/helpers"
 	"github.com/spf13/cast"
 	viperlib "github.com/spf13/viper"
 	_ "github.com/spf13/viper/remote"

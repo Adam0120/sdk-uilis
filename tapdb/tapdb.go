@@ -1,9 +1,9 @@
 package tapdb
 
 import (
-	"github.com/Adam0120/sdk-uilis/config"
-	myhttp "github.com/Adam0120/sdk-uilis/http"
-	"github.com/Adam0120/sdk-uilis/logger"
+	"github.com/Adam0120/sdk-utils/config"
+	myhttp "github.com/Adam0120/sdk-utils/http"
+	"github.com/Adam0120/sdk-utils/logger"
 	"go.uber.org/zap"
 	"strconv"
 )
